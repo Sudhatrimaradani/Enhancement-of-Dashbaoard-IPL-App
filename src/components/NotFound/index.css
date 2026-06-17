@@ -1,0 +1,25 @@
+/* Write your CSS here */
+.not-found {
+  font-size: 60px;
+  font-family: 'Bree Serif';
+  color: white;
+}
+.nofound-container {
+  display: flex;
+  background-image:url("https://assets.ccbp.in/frontend/react-js/ipl-dashboard-lg-bg.png");
+  height:100vh;
+  background-size:cover;
+  justify-content: center;
+  align-items: center;
+}
+
+@media screen and(min-width:768px){
+  .nofound-container {
+    display: flex;
+    background-image:url("https://assets.ccbp.in/frontend/react-js/ipl-dashboard-sm-bg.png");
+    height:100vh;
+    background-size:cover;
+    justify-content: center;
+    align-items: center;
+  }
+}

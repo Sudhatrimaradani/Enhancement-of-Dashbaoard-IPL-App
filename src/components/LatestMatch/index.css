@@ -1,0 +1,64 @@
+.lmheading {
+  font-family: 'Bree Serif';
+  font-weight: bold;
+  color: white;
+  font-size: 22px;
+  padding-left: 20px;
+}
+.latestmatchescard {
+  width: 90vw;
+  background-color: #1e293b;
+  background-size: cover;
+  color: white;
+  padding: 10px;
+  border-radius: 20px;
+  margin-left: 20px;
+}
+.match-details {
+  display: flex;
+  flex-direction: column;
+}
+.firstsession {
+  display: flex;
+  justify-content: space-between;
+  margin: 40px;
+  align-items: center;
+}
+.competingteam {
+  font-family: 'Bree Serif';
+  color: white;
+  font-size: 40px;
+}
+.date {
+  font-family: 'Bree Serif';
+  color: white;
+  font-size: 30px;
+}
+.text {
+  font-family: 'Bree Serif';
+  color: white;
+  font-size: 25px;
+}
+.teamlogo {
+  height: 180px;
+  width: 180px;
+  margin-right: 40px;
+}
+.seperator {
+  width: 100%;
+  color: #475569;
+}
+.secondsession {
+  margin: 20px;
+  margin-left: 40px;
+}
+.innings {
+  font-family: 'Bree Serif';
+  color: white;
+  font-size: 25px;
+}
+.inningsvalue {
+  font-family: 'Bree Serif';
+  color: white;
+  font-size: 22px;
+}
